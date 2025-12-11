@@ -1,0 +1,18 @@
+{
+	"ulid": "01KC6X77MT69VVEM7H6W52FHDT",
+	"minTime": 1764784800099,
+	"maxTime": 1764792000000,
+	"stats": {
+		"numSamples": 294907,
+		"numFloatSamples": 294907,
+		"numSeries": 943,
+		"numChunks": 2962
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KC6X77MT69VVEM7H6W52FHDT"
+		]
+	},
+	"version": 1
+}
